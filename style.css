@@ -1,0 +1,121 @@
+body {
+  font-family:
+    Times New Roman,
+    serif;
+  margin: 0;
+  padding: 0;
+  background: white;
+}
+
+header {
+  background: #ccc;
+  color: black;
+  padding: 10px;
+  text-align: left;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 22px;
+}
+
+nav {
+  background: #eee;
+  padding: 5px;
+  text-align: left;
+}
+
+nav a {
+  color: blue;
+  margin: 0 5px;
+  text-decoration: underline;
+}
+
+nav a:hover {
+  color: red;
+}
+
+.tarolo {
+  max-width: none;
+  margin: 0;
+  padding: 0 5px;
+}
+
+.menu {
+  background: none;
+  padding: 0;
+  margin: 10px 0;
+  border-radius: 0;
+}
+
+.autok {
+  display: block;
+}
+
+.auto-karta {
+  background: none;
+  border: 1px solid #aaa;
+  padding: 5px;
+  width: auto;
+  border-radius: 0;
+  color: inherit;
+  display: block;
+  cursor: default;
+  transition: none;
+  margin-bottom: 10px;
+}
+
+.auto-karta h3 {
+  color: black;
+  margin-top: 0;
+}
+
+.auto-karta p {
+  margin: 2px 0;
+  color: #333;
+}
+
+.ar {
+  color: black;
+  font-weight: normal;
+  font-size: 14px;
+}
+
+footer {
+  background: #ccc;
+  color: black;
+  text-align: left;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+.detail {
+  background: #f9f9f9;
+  border: 2px solid #333;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 15px 0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.detail h2 {
+  color: #222;
+  font-size: 20px;
+  margin-top: 0;
+  border-bottom: 2px solid #aaa;
+  padding-bottom: 10px;
+}
+
+.detail p {
+  color: #555;
+  margin: 10px 0;
+}
+
+.detail-highlight {
+  background: #fff3cd;
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-weight: bold;
+}
