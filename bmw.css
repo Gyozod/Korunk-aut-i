@@ -1,0 +1,24 @@
+/* BMW brand tweaks - stronger blue accent and card highlights */
+:root{
+  --brand-blue: #0ea5ff;
+  --brand-dark: #071129;
+}
+
+.logo{background:linear-gradient(90deg,var(--brand-blue),#7dd3fc);-webkit-background-clip:text;background-clip:text;color:transparent}
+
+.hero{background:linear-gradient(180deg,rgba(14,165,255,0.03),transparent)}
+
+.auto-karta{border-left-color:transparent}
+.auto-karta:hover{border-left-color:var(--brand-blue);box-shadow:0 28px 60px rgba(14,165,255,0.06)}
+
+.btn{box-shadow:0 8px 30px rgba(14,165,255,0.06)}
+.btn.ghost{border-color:rgba(14,165,255,0.12);color:var(--brand-blue)}
+
+/* small BMW-specific utilities */
+.specs{display:flex;gap:12px;flex-wrap:wrap}
+.specs .item{background:rgba(255,255,255,0.02);padding:6px 10px;border-radius:8px;font-size:13px}
+
+/* responsive tweaks */
+@media(min-width:900px){
+  .hero h1{font-size:56px}
+}

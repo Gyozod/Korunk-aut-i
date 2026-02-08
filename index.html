@@ -5,14 +5,34 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="Korunk autói" />
     <title>Korunk autói</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <header>
-      <h1>Korunk autói</h1>
+    <header class="site-header">
+      <div class="logo">Korunk autói</div>
+      <nav class="nav">
+        <a href="index.html" class="active">Főoldal</a>
+        <a href="inventory.html">Készlet</a>
+        <a href="bmw.html">BMW</a>
+        <a href="mercedes.html">Mercedes</a>
+        <a href="tesla.html">Tesla</a>
+        <a href="contact.html">Kapcsolat</a>
+      </nav>
     </header>
 
-    <div class="tarolo">
+    <section class="hero">
+      <h1>Káprázatos autók, futurisztikus dizájn</h1>
+      <p class="lead">Fedezze fel a legújabb modelleket — neon-fények, erő és elegancia egy helyen.</p>
+      <div class="ctas">
+        <a href="#autok" class="btn">Böngészés</a>
+        <a href="teslas.html" class="btn ghost">Tesla sorozat</a>
+      </div>
+    </section>
+
+    <main class="tarolo">
       <div class="menu">
         <h2>Üdvözöljük a Korunk autói weboldalon!</h2>
         <p>
@@ -23,58 +43,205 @@
         </p>
       </div>
 
-      <div id="autok">
-        <h2>Autók</h2>
+      <section id="autok">
+        <h2>BMW szériamodellek</h2>
         <div class="autok">
           <a href="bmw320.html" class="auto-karta">
+            <div class="img-wrap"><img src="kepek/bmw320.jpg" alt="BMW 320"></div>
             <h3>BMW 320</h3>
             <p><strong>Típus:</strong> Sedan</p>
-            <p><strong>Motor:</strong> 2.0 literes</p>
-            <p><strong>Teljesítmény:</strong> 184 LE</p>
             <p class="ar">8 500 000 Ft</p>
           </a>
-
-          <a href="tesla3.html" class="auto-karta">
-            <h3>Tesla Model 3</h3>
-            <p><strong>Típus:</strong> Elektromos sedan</p>
-            <p><strong>Motor:</strong> Elektromos</p>
-            <p><strong>Teljesítmény:</strong> 283 LE</p>
-            <p class="ar">12 500 000 Ft</p>
-          </a>
-
-          <a href="bmwx5.html" class="auto-karta">
-            <h3>BMW X5</h3>
-            <p><strong>Típus:</strong> SUV</p>
-            <p><strong>Motor:</strong> 3.0 literes</p>
-            <p><strong>Teljesítmény:</strong> 265 LE</p>
-            <p class="ar">18 900 000 Ft</p>
-          </a>
-
-          <a href="teslay.html" class="auto-karta">
-            <h3>Tesla Model Y</h3>
-            <p><strong>Típus:</strong> Elektromos SUV</p>
-            <p><strong>Motor:</strong> Elektromos</p>
-            <p><strong>Teljesítmény:</strong> 384 LE</p>
-            <p class="ar">15 200 000 Ft</p>
-          </a>
-
           <a href="bmw3series.html" class="auto-karta">
+            <div class="img-wrap"><img src="kepek/bmw3.jpg" alt="BMW 3 Series"></div>
             <h3>BMW 3 Series</h3>
             <p><strong>Típus:</strong> Sedan</p>
-            <p><strong>Motor:</strong> 2.0 literes turbo</p>
-            <p><strong>Teljesítmény:</strong> 258 LE</p>
             <p class="ar">11 200 000 Ft</p>
           </a>
+          <a href="bmwx5.html" class="auto-karta">
+            <div class="img-wrap"><img src="kepek/bmwx5.jpg" alt="BMW X5"></div>
+            <h3>BMW X5</h3>
+            <p><strong>Típus:</strong> SUV</p>
+            <p class="ar">18 900 000 Ft</p>
+          </a>
+        </div>
 
-          <a href="teslas.html" class="auto-karta">
-            <h3>Tesla Model S</h3>
+        <h2>BMW M Performance szériamodellek</h2>
+        <div class="autok">
+          <a href="bmw_m2.html" class="auto-karta">
+            <div class="img-wrap"><img src="kepek/bmw3.jpg" alt="BMW M2"></div>
+            <h3>BMW M2</h3>
+            <p><strong>Típus:</strong> Sportkupé</p>
+            <p class="ar">18 900 000 Ft</p>
+          </a>
+          <a href="bmw_m3.html" class="auto-karta">
+            <div class="img-wrap"><img src="kepek/bmw3.jpg" alt="BMW M3"></div>
+            <h3>BMW M3</h3>
+            <p><strong>Típus:</strong> Sportsedan</p>
+            <p class="ar">21 400 000 Ft</p>
+          </a>
+          <a href="bmw_m4.html" class="auto-karta">
+            <div class="img-wrap"><img src="kepek/bmw3.jpg" alt="BMW M4"></div>
+            <h3>BMW M4</h3>
+            <p><strong>Típus:</strong> Sportkupé</p>
+            <p class="ar">24 000 000 Ft</p>
+          </a>
+          <a href="bmw_m5.html" class="auto-karta">
+            <div class="img-wrap"><img src="kepek/bmw3.jpg" alt="BMW M5"></div>
+            <h3>BMW M5</h3>
+            <p><strong>Típus:</strong> Sportsedan</p>
+            <p class="ar">36 900 000 Ft</p>
+          </a>
+          <a href="bmw_m8.html" class="auto-karta">
+            <div class="img-wrap"><img src="kepek/bmw3.jpg" alt="BMW M8"></div>
+            <h3>BMW M8</h3>
+            <p><strong>Típus:</strong> Sportcoupé</p>
+            <p class="ar">kérésre</p>
+          </a>
+        </div>
+
+        <h2>BMW Premium szériamodellek</h2>
+        <div class="autok">
+          <a href="bmw_7series.html" class="auto-karta">
+            <div class="img-wrap"><img src="kepek/bmw3.jpg" alt="BMW 7 Series"></div>
+            <h3>BMW 7 Series</h3>
+            <p><strong>Típus:</strong> Luxuslimuzin</p>
+            <p class="ar">kérésre</p>
+          </a>
+          <a href="bmw_8series.html" class="auto-karta">
+            <div class="img-wrap"><img src="kepek/bmw3.jpg" alt="BMW 8 Series"></div>
+            <h3>BMW 8 Series</h3>
+            <p><strong>Típus:</strong> Luxuskupé</p>
+            <p class="ar">kérésre</p>
+          </a>
+          <a href="bmw_x7.html" class="auto-karta">
+            <div class="img-wrap"><img src="kepek/bmwx5.jpg" alt="BMW X7"></div>
+            <h3>BMW X7</h3>
+            <p><strong>Típus:</strong> Luxus SUV</p>
+            <p class="ar">28 900 000 Ft</p>
+          </a>
+          <a href="bmw_x6.html" class="auto-karta">
+            <div class="img-wrap"><img src="kepek/bmwx5.jpg" alt="BMW X6"></div>
+            <h3>BMW X6</h3>
+            <p><strong>Típus:</strong> Sportcoupé SUV</p>
+            <p class="ar">26 500 000 Ft</p>
+          </a>
+          <a href="bmw_i7.html" class="auto-karta">
+            <div class="img-wrap"><img src="kepek/bmw3.jpg" alt="BMW i7"></div>
+            <h3>BMW i7</h3>
+            <p><strong>Tipus:</strong> Elektromos limuzin</p>
+            <p class="ar">kérésre</p>
+          </a>
+        </div>
+
+        <h2>Mercedes szériamodellek</h2>
+        <div class="autok">
+          <a href="mercedes_aclass.html" class="auto-karta">
+            <div class="img-wrap"><img src="kepek/tesla3.jpg" alt="Mercedes A-Class"></div>
+            <h3>Mercedes A-Class</h3>
+            <p><strong>Típus:</strong> Kompakt prémium sedan</p>
+            <p class="ar">11 200 000 Ft</p>
+          </a>
+          <a href="mercedes_cclass.html" class="auto-karta">
+            <div class="img-wrap"><img src="kepek/tesla3.jpg" alt="Mercedes C-Class"></div>
+            <h3>Mercedes C-Class</h3>
+            <p><strong>Típus:</strong> Prémium sedan</p>
+            <p class="ar">13 500 000 Ft</p>
+          </a>
+          <a href="mercedes_eclass.html" class="auto-karta">
+            <div class="img-wrap"><img src="kepek/tesla3.jpg" alt="Mercedes E-Class"></div>
+            <h3>Mercedes E-Class</h3>
+            <p><strong>Típus:</strong> Prémium sedan</p>
+            <p class="ar">18 900 000 Ft</p>
+          </a>
+          <a href="mercedes_sclass.html" class="auto-karta">
+            <div class="img-wrap"><img src="kepek/teslas.jpg" alt="Mercedes S-Class"></div>
+            <h3>Mercedes S-Class</h3>
+            <p><strong>Típus:</strong> Luxuslimuzin</p>
+            <p class="ar">kérésre</p>
+          </a>
+        </div>
+
+        <h2>Mercedes AMG csúcsmodellek</h2>
+        <div class="autok">
+          <a href="mercedes_amgc63.html" class="auto-karta">
+            <div class="img-wrap"><img src="kepek/tesla3.jpg" alt="Mercedes AMG C63"></div>
+            <h3>Mercedes AMG C63</h3>
+            <p><strong>Típus:</strong> Sportsedan</p>
+            <p class="ar">26 000 000 Ft</p>
+          </a>
+          <a href="mercedes_amggt.html" class="auto-karta">
+            <div class="img-wrap"><img src="kepek/teslas.jpg" alt="Mercedes AMG GT"></div>
+            <h3>Mercedes AMG GT</h3>
+            <p><strong>Típus:</strong> Csúcssportkocsi</p>
+            <p class="ar">35 000 000 Ft</p>
+          </a>
+        </div>
+
+        <h2>Mercedes SUV és terepjáró szériamodellek</h2>
+        <div class="autok">
+          <a href="mercedes_glc.html" class="auto-karta">
+            <div class="img-wrap"><img src="kepek/bmwx5.jpg" alt="Mercedes GLC"></div>
+            <h3>Mercedes GLC</h3>
+            <p><strong>Típus:</strong> Kompakt luxus SUV</p>
+            <p class="ar">16 500 000 Ft</p>
+          </a>
+          <a href="mercedes_gle.html" class="auto-karta">
+            <div class="img-wrap"><img src="kepek/bmwx5.jpg" alt="Mercedes GLE"></div>
+            <h3>Mercedes GLE</h3>
+            <p><strong>Típus:</strong> Nagydarab luxus SUV</p>
+            <p class="ar">28 500 000 Ft</p>
+          </a>
+          <a href="mercedes_gclass.html" class="auto-karta">
+            <div class="img-wrap"><img src="kepek/bmwx5.jpg" alt="Mercedes G-Class"></div>
+            <h3>Mercedes G-Class</h3>
+            <p><strong>Típus:</strong> Ikonikus terepjáró</p>
+            <p class="ar">32 000 000 Ft</p>
+          </a>
+        </div>
+
+        <h2>Tesla elektromos modellek</h2>
+        <div class="autok">
+          <a href="tesla3.html" class="auto-karta">
+            <div class="img-wrap"><img src="kepek/tesla 3.jpg" alt="Tesla Model 3"></div>
+            <h3>Tesla Model 3</h3>
             <p><strong>Típus:</strong> Elektromos sedan</p>
-            <p><strong>Motor:</strong> Elektromos</p>
-            <p><strong>Teljesítmény:</strong> 517 LE</p>
+            <p class="ar">12 500 000 Ft</p>
+          </a>
+          <a href="teslay.html" class="auto-karta">
+            <div class="img-wrap"><img src="kepek/teslay.jpg" alt="Tesla Model Y"></div>
+            <h3>Tesla Model Y</h3>
+            <p><strong>Típus:</strong> Elektromos SUV</p>
+            <p class="ar">15 200 000 Ft</p>
+          </a>
+          <a href="teslas.html" class="auto-karta">
+            <div class="img-wrap"><img src="kepek/teslas.jpg" alt="Tesla Model S"></div>
+            <h3>Tesla Model S</h3>
+            <p><strong>Típus:</strong> Elektromos prémium sedan</p>
             <p class="ar">24 500 000 Ft</p>
           </a>
         </div>
-      </div>
-    </div>
+
+        <h2>Mercedes elektromos modellek</h2>
+        <div class="autok">
+          <a href="mercedes_eqs.html" class="auto-karta">
+            <div class="img-wrap"><img src="kepek/teslas.jpg" alt="Mercedes EQS"></div>
+            <h3>Mercedes EQS</h3>
+            <p><strong>Tipus:</strong> Elektromos luxuslimuzin</p>
+            <p class="ar">32 500 000 Ft</p>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <svg aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;pointer-events:none">
+      <filter id="sharpen">
+        <feConvolveMatrix order="3" kernelMatrix="0 -1 0 -1 5 -1 0 -1 0" divisor="1" bias="0"/>
+      </filter>
+    </svg>
+
+    <footer>
+      &copy; 2026 Korunk autói — Minden jog fenntartva.
+    </footer>
   </body>
 </html>

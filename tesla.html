@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Tesla modellek — Korunk autói" />
+    <title>Tesla — Korunk autói</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="logo">Korunk autói</div>
+      <nav class="nav">
+        <a href="index.html">Főoldal</a>
+        <a href="inventory.html">Készlet</a>
+        <a href="bmw.html">BMW</a>
+        <a href="tesla.html" class="active">Tesla</a>
+        <a href="contact.html">Kapcsolat</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <h1>Tesla modellek</h1>
+      <p class="lead">Elektromos erő és kifinomultság — ideális flottákhoz és kereskedésekhez.</p>
+    </section>
+
+    <svg aria-hidden="true" focusable="false" style="position:absolute;width:0;height:0;pointer-events:none">
+      <filter id="sharpen">
+        <feConvolveMatrix order="3" kernelMatrix="0 -1 0 -1 5 -1 0 -1 0" divisor="1" bias="0"/>
+      </filter>
+    </svg>
+
+    <main class="tarolo">
+      <section id="autok">
+        <h2>Tesla elektromos modellek</h2>
+        <div class="autok">
+          <a href="tesla3.html" class="auto-karta">
+            <div class="img-wrap"><img src="kepek/tesla 3.jpg" alt="Tesla Model 3"></div>
+            <h3>Tesla Model 3</h3>
+            <p><strong>Típus:</strong> Elektromos sedan</p>
+            <p><strong>Teljesítmény:</strong> 283 LE</p>
+            <p class="ar">12 500 000 Ft</p>
+          </a>
+
+          <a href="teslay.html" class="auto-karta">
+            <div class="img-wrap"><img src="kepek/teslay.jpg" alt="Tesla Model Y"></div>
+            <h3>Tesla Model Y</h3>
+            <p><strong>Típus:</strong> Elektromos SUV</p>
+            <p><strong>Teljesítmény:</strong> 384 LE</p>
+            <p class="ar">15 200 000 Ft</p>
+          </a>
+
+          <a href="teslas.html" class="auto-karta">
+            <div class="img-wrap"><img src="kepek/teslas.jpg" alt="Tesla Model S"></div>
+            <h3>Tesla Model S</h3>
+            <p><strong>Típus:</strong> Elektromos prémium sedan</p>
+            <p><strong>Teljesítmény:</strong> 517 LE</p>
+            <p class="ar">24 500 000 Ft</p>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      &copy; 2026 Korunk autói — Tesla ajánlatok.
+    </footer>
+  </body>
+</html>
